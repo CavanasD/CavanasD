@@ -2,7 +2,7 @@
 <p align="center"><img align="center" width="280" src="./.github/text-logo-light.svg#gh-light-mode-only"/></p>
 
 <div align="center">
-  <img src="./.github/profile-cover.png" width="86%" alt="CavanasD profile cover" />
+
 
   <p>
     <a href="https://n1n3bird.top">
