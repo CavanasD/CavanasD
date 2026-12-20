@@ -59,6 +59,10 @@ Learning security through mobile internals, firmware research, reverse engineeri
 </p>
 
 ### My Status
-[![N1n3Bird's GitHub stats](https://github-stats-extended.vercel.app/api?username=CavanasD)](https://github.com/stats-organization/github-stats-extended)
+
+<p align="center">
+  <img src="./.github/cards/stats-dark.svg#gh-dark-mode-only" width="90%" alt="NineBird's GitHub Stats" />
+  <img src="./.github/cards/stats-light.svg#gh-light-mode-only" width="90%" alt="NineBird's GitHub Stats" />
+</p>
 
 
