@@ -60,9 +60,7 @@ Learning security through mobile internals, firmware research, reverse engineeri
 
 ### My Status
 
-<p align="center">
-  <img src="./.github/cards/stats-dark.svg#gh-dark-mode-only" width="90%" alt="NineBird's GitHub Stats" />
-  <img src="./.github/cards/stats-light.svg#gh-light-mode-only" width="90%" alt="NineBird's GitHub Stats" />
-</p>
+<img src="./.github/cards/stats-dark.svg#gh-dark-mode-only" width="450" alt="NineBird's GitHub Stats" />
+<img src="./.github/cards/stats-light.svg#gh-light-mode-only" width="450" alt="NineBird's GitHub Stats" />
 
 
